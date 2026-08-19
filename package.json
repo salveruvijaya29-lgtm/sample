@@ -1,0 +1,11 @@
+{
+  "name": "playwright-capstone",
+  "version": "1.0.0",
+  "description": "Playwright Capstone Project",
+  "scripts": {
+    "test": "npx playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.62.0"
+  }
+}

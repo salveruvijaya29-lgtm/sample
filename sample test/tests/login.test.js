@@ -1,7 +1,8 @@
 // tests/login.spec.js
 // Credentials come from environment variables (set in GitHub Secrets or .env locally)
-const { test, expect } = require('@playwright/test');
-
+import { test, expect } from '@playwright/test';
+import dotenv from "dotenv";
+dotenv.config();
 test('Login with valid credentials', async ({ page }) => {
     const username = process.env.LOGIN_USERNAME || 'student';
     const password = process.env.LOGIN_PASSWORD || 'Password123';
